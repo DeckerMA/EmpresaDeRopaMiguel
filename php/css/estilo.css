@@ -1,0 +1,12 @@
+       body {
+            padding-top: 55px;
+        }
+        .producto img {
+            height: 200px;
+            object-fit: cover;
+        }
+     #galeriaCarrusel img {
+        height: 400px;
+        object-fit: cover;
+        border-radius: 10px;
+    }
